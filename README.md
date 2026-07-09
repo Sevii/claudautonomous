@@ -14,6 +14,7 @@ The repository is organized into subdirectories, each containing a specific inte
 - `transcription-parakeet/` - NVIDIA Parakeet v2 transcription implementation
 - `langchain-gemini-audio/` - LangChain and Gemini audio examples
 - `nws-weather-api/` - National Weather Service API integration with HTML rendering
+- `3d_printing_design_skill.md` - LLM skill: design-for-manufacturing guidance for FDM/FFF 3D printing in standard plastics (PLA/PETG/ABS/CF/TPU)
 
 More examples will be added as the project grows.
 
