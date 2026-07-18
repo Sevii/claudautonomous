@@ -1,0 +1,12 @@
+{
+  "name": "amazon-ses-transactional-emails",
+  "version": "1.0.0",
+  "description": "Reference implementation for transactional email via Amazon SES on a custom domain",
+  "type": "module",
+  "scripts": {
+    "send": "node send-email.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-sesv2": "^3.600.0"
+  }
+}
